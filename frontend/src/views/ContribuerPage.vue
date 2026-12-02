@@ -95,9 +95,9 @@ async function submit() {
           <p v-if="submitError" class="text-danger small mt-3 mb-0">{{ submitError }}</p>
           <button class="btn btn-danger fw-bold mt-2 w-auto" type="submit" :disabled="saving">{{ saving ? 'Envoi…' : 'Envoyer à la modération' }} <span>↗</span></button>
         </form>
-        <div v-else class="alert alert-success border-0 shadow-sm"><h2 class="h5 fw-bold">Merci pour votre contribution !</h2><p class="mb-0">Elle a été transmise à l’équipe de modération DAC Mayotte. Vous serez informé de son traitement.</p></div>
+        <div v-else class="alert alert-success border-0 shadow-sm"><h2 class="h5 fw-bold">Merci pour votre contribution !</h2><p class="mb-0">Elle a été transmise à l’équipe de modération du site et sera examinée avant toute publication.</p></div>
       </section>
-      <aside class="col-lg-5"><div class="card border-0 shadow-sm p-4"><h2 class="h5 fw-bold">Comment cela fonctionne ?</h2><ol class="small mb-0"><li class="mb-2">Vous déposez un récit ou un média.</li><li class="mb-2">La DAC vérifie le contenu et peut demander une précision.</li><li>Après validation, il rejoint la bibliothèque culturelle.</li></ol></div></aside>
+      <aside class="col-lg-5"><div class="card border-0 shadow-sm p-4"><h2 class="h5 fw-bold">Comment cela fonctionne ?</h2><ol class="small mb-0"><li class="mb-2">Vous déposez un récit ou un média.</li><li class="mb-2">L’administrateur du site relit la proposition.</li><li>Après validation, elle rejoint la bibliothèque culturelle.</li></ol></div></aside>
     </div>
   </main>
 </template>

@@ -135,7 +135,7 @@ onMounted(() => {
 
 <template>
   <main class="page-shell p-4 p-lg-5">
-    <div v-if="!props.isAdmin" class="alert alert-warning border-0 shadow-sm">Accès réservé aux administrateurs du DAC Mayotte.</div>
+    <div v-if="!props.isAdmin" class="alert alert-warning border-0 shadow-sm">Accès réservé aux administrateurs du site.</div>
     <template v-else>
       <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
         <div><span class="badge rounded-pill eyebrow mb-3">ESPACE ADMINISTRATEUR</span><h1 class="fw-bold mb-2">Gestion des contenus</h1><p class="text-secondary mb-0">Les modifications sont enregistrées dans MariaDB et publiées sur le site.</p></div>

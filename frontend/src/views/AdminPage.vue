@@ -19,7 +19,7 @@ function login() { emit('admin-login', { ...credentials.value }) }
   <main class="page-shell p-4 p-lg-5">
     <div v-if="!props.isAdmin" class="login-section card border-0 shadow-sm">
       <form class="login-form p-4 p-lg-5" @submit.prevent="login">
-        <span class="badge rounded-pill eyebrow mb-3">DAC MAYOTTE</span>
+        <span class="badge rounded-pill eyebrow mb-3">ESPACE ADMINISTRATEUR</span>
         <h1 class="fw-bold mb-2">Connexion admin</h1>
         <p class="text-secondary">Connectez-vous pour gérer les récits et les contributions.</p>
         <label class="form-label mt-3" for="admin-email">Adresse e-mail</label>

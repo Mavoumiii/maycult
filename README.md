@@ -33,7 +33,7 @@ Le build utilise `https://maycult.alwaysdata.net/api` par défaut. Pour changer 
 
 Pour autoriser les appels depuis le site publié, configurez `CLIENT_ORIGIN` dans l’environnement backend avec les deux origines, séparées par une virgule : `http://localhost:5173,https://mavoumiii.github.io`, puis redémarrez l’API. Le backend autorise également cette origine GitHub Pages par défaut.
 
-Les pages publiques ont chacune leur propre chemin : Accueil `/`, Explorer `/explorer`, Lieux de mémoire `/lieux-de-memoire`, Événements `/evenements`, Quiz `/quiz`, Profil `/profil`, Contribuer `/contribuer`, Proposer un événement `/proposer-evenement`, Diaspora `/diaspora`, À propos `/a-propos` et Contact `/contact`. Le workflow publie aussi une page de repli pour que les liens directs et le rechargement de ces URL fonctionnent sur GitHub Pages.
+Les pages publiques ont chacune leur propre chemin : Accueil `/`, Explorer `/explorer`, Lieux de mémoire `/lieux-de-memoire`, Événements `/evenements`, Quiz `/quiz`, Profil `/profil`, Contribuer `/contribuer`, Proposer un événement `/proposer-evenement`, Diaspora `/diaspora`, À propos `/a-propos`, Contact `/contact`, Mentions légales `/mentions-legales`, Confidentialité `/confidentialite` et Cookies `/cookies`. Le workflow publie aussi une page de repli pour que les liens directs et le rechargement de ces URL fonctionnent sur GitHub Pages.
 
 ## Organisation
 

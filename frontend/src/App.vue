@@ -19,6 +19,9 @@ import AdminEventsPage from './views/AdminEventsPage.vue'
 import AdminCatalogPage from './views/AdminCatalogPage.vue'
 import ProposerEvenementPage from './views/ProposerEvenementPage.vue'
 import ContactPage from './views/ContactPage.vue'
+import MentionsLegalesPage from './views/MentionsLegalesPage.vue'
+import ConfidentialitePage from './views/ConfidentialitePage.vue'
+import CookiesPage from './views/CookiesPage.vue'
 import ContentDetailPage from './views/ContentDetailPage.vue'
 import { apiRequest } from './services/api.js'
 import { fallbackArticleImages, fallbackEventImages, fallbackPlaceImage, getArticleImage } from './data/siteData.js'
@@ -35,6 +38,9 @@ const publicRoutes = {
   diaspora: '/diaspora',
   apropos: '/a-propos',
   contact: '/contact',
+  'mentions-legales': '/mentions-legales',
+  confidentialite: '/confidentialite',
+  cookies: '/cookies',
 }
 const adminRoutes = {
   admin: '/admin',
@@ -83,7 +89,7 @@ const selectedItem = ref(null)
 const submittedContributions = ref([])
 const isLoading = ref(true)
 const detailReturnScrollPosition = ref(0)
-const pages = { accueil: AccueilPage, explorer: ExplorerPage, 'lieux-memoire': LieuxMemoirePage, evenements: EvenementsPage, contribuer: ContribuerPage, 'proposer-evenement': ProposerEvenementPage, diaspora: DiasporaPage, apropos: AProposPage, moderation: ModerationPage, admin: AdminPage, 'community-profiles': CommunityProfilesPage, 'admin-events': AdminEventsPage, 'admin-catalog': AdminCatalogPage, contact: ContactPage, quiz: QuizPage, profil: ProfilPage }
+const pages = { accueil: AccueilPage, explorer: ExplorerPage, 'lieux-memoire': LieuxMemoirePage, evenements: EvenementsPage, contribuer: ContribuerPage, 'proposer-evenement': ProposerEvenementPage, diaspora: DiasporaPage, apropos: AProposPage, moderation: ModerationPage, admin: AdminPage, 'community-profiles': CommunityProfilesPage, 'admin-events': AdminEventsPage, 'admin-catalog': AdminCatalogPage, contact: ContactPage, 'mentions-legales': MentionsLegalesPage, confidentialite: ConfidentialitePage, cookies: CookiesPage, quiz: QuizPage, profil: ProfilPage }
 const currentPage = computed(() => pages[activePage.value] || AccueilPage)
 const authToken = computed(() => isAdmin.value ? adminToken.value : memberToken.value)
 const allEvents = computed(() => managedEvents.value.filter((event) => event.status === 'Validé'))

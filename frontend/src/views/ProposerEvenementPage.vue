@@ -78,7 +78,7 @@ async function submit() {
         </form>
         <div v-else class="alert alert-success border-0 shadow-sm">
           <h2 class="h5 fw-bold">Votre événement a bien été transmis</h2>
-          <p class="mb-0">L’équipe DAC Mayotte vérifiera votre proposition. Elle apparaîtra dans l’agenda public après validation.</p>
+          <p class="mb-0">L’équipe de modération vérifiera votre proposition. Elle pourra apparaître dans l’agenda public après validation.</p>
         </div>
       </section>
 

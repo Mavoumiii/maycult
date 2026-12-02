@@ -22,18 +22,26 @@ table { width: 100%; border-collapse: collapse; } th, td { padding: 14px 16px; b
 .profile-community-card .profile-card { border-bottom: 1px solid #dee2e6; padding-bottom: 24px; }
 .profile-community-card .contribution-form { padding-top: 24px; width: 100%; }
 
-.site-footer { box-shadow: 0 -.2rem .55rem rgba(0, 0, 0, .18); color: #000; margin-top: 3rem; padding: .5rem 0; }
-.admin-footer .footer-grid { grid-template-columns: 1fr auto; }
-.footer-grid { align-items: center; display: grid; gap: 1.5rem; grid-template-columns: minmax(220px, 1fr) auto minmax(250px, 1fr); }
-.footer-grid small { color: #000; text-align: right; }
+.site-footer { background: #f8f5ef; border-top: 1px solid #e8dfd2; color: #292524; margin-top: 3rem; padding: 2.5rem 0 1rem; }
+.footer-main { display: grid; gap: 3rem; grid-template-columns: minmax(210px, .8fr) minmax(0, 2fr); padding-bottom: 2rem; }
+.footer-identity { max-width: 280px; }
 .footer-brand { align-items: center; background: transparent; border: 0; color: #000; display: inline-flex; font-size: .9rem; font-weight: 700; gap: .6rem; padding: 0; }
 .brand-mark { align-items: center; background: transparent; display: inline-flex; height: auto; justify-content: center; overflow: hidden; width: 120px; }
 .brand-mark img { height: 100%; object-fit: contain; width: 100%; }
-.site-footer p { color: #000000a8; font-size: .84rem; margin: .55rem 0 0; }
-.footer-links { display: flex; flex-wrap: wrap; gap: .75rem 1.1rem; justify-content: center; }
-.footer-links button, .footer-links a { background: transparent; border: 0; color: #000000a8; font-size: 1.0rem; padding: 0; text-decoration: none; }
-.footer-links button:hover, .footer-links a:hover { color: var(--mc-red); text-decoration: underline; }
+.footer-identity p, .footer-group p { color: #655f5a; font-size: .88rem; line-height: 1.6; margin: .75rem 0 0; }
+.footer-navigation { display: grid; gap: 1.5rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.footer-group h2 { color: #342d29; font-size: .78rem; font-weight: 700; letter-spacing: .06em; margin: .3rem 0 .9rem; text-transform: uppercase; }
+.footer-group ul { display: grid; gap: .6rem; list-style: none; margin: 0; padding: 0; }
+.footer-link { background: transparent; border: 0; color: #655f5a; cursor: pointer; font-size: .88rem; padding: 0; text-align: left; text-decoration: none; }
+.footer-link:hover { color: var(--mc-red); text-decoration: underline; }
+.footer-link:focus-visible { border-radius: .15rem; outline: 2px solid var(--mc-red); outline-offset: 3px; }
+.footer-bottom { align-items: center; border-top: 1px solid #e8dfd2; display: flex; justify-content: space-between; padding-top: 1rem; }
+.footer-bottom small { color: #655f5a; font-size: .78rem; }
+.footer-admin { align-items: center; display: flex; justify-content: space-between; }
+.footer-admin small { color: #655f5a; text-align: right; }
+.admin-footer { padding: .75rem 0; }
 
-@media (max-width: 767.98px) { .footer-grid { grid-template-columns: 1fr; } .footer-grid small { text-align: left; } .footer-links { justify-content: flex-start; } }
+@media (max-width: 991.98px) { .footer-main { gap: 2rem; grid-template-columns: 1fr; } .footer-navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767.98px) { .footer-bottom { align-items: flex-start; flex-direction: column; gap: .65rem; } .footer-admin { align-items: flex-start; flex-direction: column; gap: .5rem; } .footer-admin small { text-align: left; } }
 @media (max-width: 991.98px) { .page-shell { padding-inline: 1rem !important; } .filter-bar { align-items: stretch; flex-direction: column; } .filter-bar input { width: 100%; } .profile-layout { grid-template-columns: 1fr; } .profile-layout.col-lg-8, .login-section { width: 100%; } .container-wide { width: min(100%, calc(100% - 8px)); } }
 @media (max-width: 575.98px) { .page-shell { padding: 1.25rem .75rem !important; } .section-heading { align-items: flex-start; flex-direction: column; gap: .5rem; } .table-wrap { margin-inline: -.25rem; } th, td { padding: 11px 12px; } .profile-card, .contribution-form { padding: 22px; } .brand-mark { width: 100px; } }
